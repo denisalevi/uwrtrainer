@@ -11,6 +11,13 @@ Release process: `npm version <patch|minor>` (bumps `package.json` and creates t
 
 ## [Unreleased]
 
+## [0.44.3] - 2026-12-26
+
+### Security
+- **Next.js 16.2.6 → 16.5.2** (and `eslint-config-next`), picking up the Next.js December 2026
+  security release (five High, three Medium advisories, among them memory-exhaustion DoS via
+  `/_next/image` and streaming Route Handlers). No code changes needed.
+
 ## [0.44.2] - 2026-11-22
 
 ### Changed
